@@ -1,0 +1,14 @@
+[project]
+name = "fraudguard-ai"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.2",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "flask>=3.0.0",
+    "gunicorn>=23.0.0",
+    "joblib>=1.4.0",
+]
